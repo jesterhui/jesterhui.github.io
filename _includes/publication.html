@@ -1,0 +1,1 @@
+<p class="pub">{{ include.pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}, <a href="https://doi.org/{{ include.pub.doi }}">{{ include.pub.title }}</a>, <i>{{ include.pub.journal }}</i> {{ include.pub.volume }} ({{ include.pub.year }}).</p>

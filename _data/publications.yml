@@ -1,0 +1,59 @@
+# Newest first. `selected: true` also lists the paper on the home page.
+- authors: "**J. A. Esterhuizen**, A. Mathur, B. R. Goldsmith, S. Linic"
+  title: "High-performance iridium–molybdenum oxide electrocatalysts for water oxidation in acid: Bayesian optimization discovery and experimental testing"
+  journal: J. Am. Chem. Soc.
+  volume: 146
+  issue: 8
+  pages: 5511–5522
+  year: 2024
+  doi: 10.1021/jacs.3c13491
+  selected: true
+
+- authors: "**J. A. Esterhuizen**, B. R. Goldsmith, S. Linic"
+  title: "Interpretable machine learning for knowledge generation in heterogeneous catalysis"
+  journal: Nature Catalysis
+  volume: 5
+  issue: 3
+  pages: 175–184
+  year: 2022
+  doi: 10.1038/s41929-022-00744-z
+  selected: true
+
+- authors: "**J. A. Esterhuizen**, B. R. Goldsmith, S. Linic"
+  title: "Uncovering electronic and geometric descriptors of chemical activity for metal alloys and oxides using unsupervised machine learning"
+  journal: Chem Catalysis
+  volume: 1
+  issue: 4
+  pages: 923–940
+  year: 2021
+  doi: 10.1016/j.checat.2021.07.014
+  selected: true
+
+- authors: "**J. A. Esterhuizen**, B. R. Goldsmith, S. Linic"
+  title: "Theory-guided machine learning finds geometric structure-property relationships for chemisorption on subsurface alloys"
+  journal: Chem
+  volume: 6
+  issue: 11
+  pages: 3100–3117
+  year: 2020
+  doi: 10.1016/j.chempr.2020.09.001
+  selected: true
+
+- authors: "N. M. Orchanian, L. E. Hong, J. A. Skrainka, **J. A. Esterhuizen**, D. A. Popov, S. C. Marinescu"
+  title: "Surface-immobilized conjugated polymers incorporating rhenium bipyridine motifs for electrocatalytic and photocatalytic CO<sub>2</sub> reduction"
+  journal: ACS Applied Energy Materials
+  volume: 2
+  issue: 1
+  pages: 110–123
+  year: 2019
+  doi: 10.1021/acsaem.8b01745
+
+- authors: "B. R. Goldsmith, **J. Esterhuizen**, J.-X. Liu, C. J. Bartel, C. Sutton"
+  title: "Machine learning for heterogeneous catalyst design and discovery"
+  journal: AIChE Journal
+  volume: 64
+  issue: 7
+  pages: 2311–2323
+  year: 2018
+  doi: 10.1002/aic.16198
+  selected: true

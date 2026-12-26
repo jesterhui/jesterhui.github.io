@@ -1,5 +1,4 @@
 ---
-layout: distill
 title: Analogies between markets and fantasy football
 date: 2024-08-14
 ---

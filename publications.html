@@ -1,0 +1,15 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<h1>Publications</h1>
+<p>Also on <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>.</p>
+<section>
+{%- for pub in site.data.publications %}
+<div class="entry">
+  <p class="years">{{ pub.year }}</p>
+  {% include publication.html pub=pub %}
+</div>
+{%- endfor %}
+</section>

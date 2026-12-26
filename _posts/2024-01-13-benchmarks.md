@@ -1,13 +1,7 @@
 ---
-layout: distill
 title: Errors in Machine Learning Benchmark Datasets
 date: 2024-01-31
-toc:
-  - name: "Introduction: The importance of dataset quality"
-  - name: "Textual entailment and the MultiNLI dataset"
-  - name: "Confident learning: A method for identifying noisy labels"
-  - name: "Fine-tuning a BERT model on the MultiNLI dataset"
-  - name: "Looking for label errors"
+math: true
 ---
 ## Introduction: The importance of dataset quality
 
@@ -43,12 +37,11 @@ The MultiNLI dataset (which was created at NYU by [Williams et al.](https://acla
 Confident Learning is a data-centric approach for identifying which data in a dataset has noisy labels (i.e., which data is mislabeled or confusing). The approach was developed at MIT by [Northcutt et al.](https://arxiv.org/abs/1911.00068). The intuition behind this approach is that a model's confidence in its predictions on a held-out set can be used to identify and correct mislabeled data within that held-out set (hence the name confident learning). From a practical standpoint, given a fixed classification ontology, data points identified as having noisy labels can either be relabeled or removed. 
 
 Confident learning can also reveal when a classification ontology is not well-structured. Take, for instance, an image classification task that differentiates between two breeds of cows: Ayrshire and Guernsey. 
-<div class="which_cow">
-        {% include figure.html path="assets/img/which_breed_of_dairy_cow_are_you.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
-</div>
-<div class="caption">
-    Which breed of dairy cow are YOU?
-</div>
+<figure>
+  <img src="/assets/img/which_breed_of_dairy_cow_are_you.jpeg" width="782" height="960" alt="Meme asking which breed of dairy cow you are">
+  <figcaption>Which breed of dairy cow are YOU?</figcaption>
+</figure>
+
 Due to the visual similarities between these breeds, classifying them based on images alone may result in low prediction confidence. Simply discarding these data is likely sub-optimal, however, as the classifier is accurately recognizing the subjects as cows. Here, the issue may lie in the design of the classification ontology itself, and it might be more practical to combine these two categories into a single, broader class, such as 'brown cow'.
 
 Feel free to skip this next portion if you are not interested in the math, it's not necessarily important for developing an intuition around the approach. But I like math so here is a little:
@@ -69,12 +62,11 @@ I link a Colab notebook for running the model training, as well as performing co
 ## Looking for label errors
 After training a model on the MultiNLI task, I used the confident learning approach to look for label errors in the matched validation set. The confident joint matrix for the matched validation set is shown below. 
 
-<div class="confident_joint">
-        {% include figure.html path="assets/img/confident_joint.png" class="img-fluid rounded z-depth-1" zoomable=true %}
-</div>
-<div class="caption">
-    Confident joint for the MultiNLI matched validation set. The x-axis corresponds to the latent true label, and the y-axis corresponds to the predicted label.
-</div>
+<figure>
+  <img src="/assets/img/confident_joint.png" width="1630" height="1598" alt="Matrix of confident joint counts for the entailment, neutral, and contradiction labels">
+  <figcaption>Confident joint for the MultiNLI matched validation set. The x-axis corresponds to the latent true label, and the y-axis corresponds to the predicted label.</figcaption>
+</figure>
+
 Of the 9815 entries, 595 were off-diagonal in the confident joint, corresponding to ~6% of all entries. The data suggest that most label noise arises in relation to the neutral class. This is to be expected, as the neutral class bridges the other two classes and is generally the most nebulous of the three. The data suggest that there is some labeler bias away from the contradiction label towards the entailment label, with the entries below the diagonal in the confident joint having more entries than the entries above the diagonal.
 
 Below, I present a selection of cherry-picked off-diagonal entries. Upon a vibes-based manual inspection (extremely rigorous), these entries generally fall into three categories: 
