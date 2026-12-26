@@ -1,18 +1,24 @@
 ---
 layout: default
 ---
-<header>
+<header class="row">
   <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" width="1024" height="768" alt="Jacques Esterhuizen">
-  <h1>Jacques Esterhuizen</h1>
-  <p>San Francisco, CA</p>
-  <p>email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-  <p><span class="sc">url</span>: <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>, <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>, <a href="https://github.com/{{ site.github }}">GitHub</a></p>
-  <p class="intro">Hi! I am currently an applied scientist at <a href="https://sustainability.aboutamazon.com/">Amazon Sustainability</a> working on carbon measurement and AI for Materials. Prior to Amazon, I got my Ph.D. in Chemical Engineering at the <a href="https://umich.edu/">University of Michigan</a>, where my thesis focused on using machine learning to augment and improve quantum mechanical studies of catalytic materials, with a focus on materials discovery and optimization.</p>
+  <div class="text">
+    <h1>Jacques Esterhuizen</h1>
+    <p>San Francisco, CA</p>
+    <p>email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p><span class="sc">url</span>: <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>, <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>, <a href="https://github.com/{{ site.github }}">GitHub</a></p>
+    <p class="intro">Hi! I am currently an applied scientist at <a href="https://sustainability.aboutamazon.com/">Amazon Sustainability</a> working on carbon measurement and AI for Materials. Prior to Amazon, I got my Ph.D. in Chemical Engineering at the <a href="https://umich.edu/">University of Michigan</a>, where my thesis focused on using machine learning to augment and improve quantum mechanical studies of catalytic materials, with a focus on materials discovery and optimization.</p>
+  </div>
 </header>
 
 <section id="publications">
-  <h2>Publications</h2>
-  <p>Also on <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>.</p>
+  <div class="row">
+    <div class="text">
+      <h2>Publications</h2>
+      <p>Also on <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>.</p>
+    </div>
+  </div>
   {%- for pub in site.data.publications %}
   {% include publication.html pub=pub %}
   {%- endfor %}

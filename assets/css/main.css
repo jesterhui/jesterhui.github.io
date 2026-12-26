@@ -16,10 +16,9 @@
   font-display: swap;
 }
 
-/* Proportions follow the resume: a 5.8in column of 10pt type, with years set
-   small in a 1.05in left margin. --gutter is that margin. */
+/* One grid for the whole page: images hang in a left column about a third of
+   the width, and all text shares one left edge beside them. */
 :root {
-  --gutter: 7.5rem;
   --link: #1660a0;
   font-size: 118.75%;
 }
@@ -27,9 +26,9 @@
 * { box-sizing: border-box; }
 
 body {
-  max-width: calc(42rem + var(--gutter) + 3rem);
+  max-width: 49rem;
   margin: 0 auto;
-  padding: 3.5rem 1.5rem 4rem calc(var(--gutter) + 1.5rem);
+  padding: 3.5rem 1.5rem 4rem;
   background: #fff;
   color: #000;
   font-family: "Libertinus Serif", "Linux Libertine O", Palatino, Georgia, serif;
@@ -43,52 +42,38 @@ a { color: var(--link); text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 0.15em; }
 
 p { margin: 0; }
-h1, h2, h3 { font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h1, h2, h3 { font-weight: 400; line-height: 1.2; }
 h1 { font-size: 1.75rem; margin: 0 0 0.6rem; }
-h2 { font-size: 1.45rem; margin: 1.6rem 0 0.5rem; }
+h2 { font-size: 1.45rem; margin: 0 0 0.4rem; }
+h3 { font-size: 1rem; line-height: inherit; margin: 0 0 0.15rem; text-wrap: pretty; }
+sub, sup { line-height: 0; }
 
 nav { margin-bottom: 1.6rem; }
-
 .sc { font-variant-caps: small-caps; }
 
-/* Intro */
+.row { display: grid; grid-template-columns: 14fr 30fr; column-gap: 2rem; }
+.text { grid-column: 2; min-width: 0; }
+
 .photo {
-  float: right;
-  width: 10rem;
-  height: 12.5rem;
-  margin: 0.4rem 0 1rem 2rem;
+  width: 100%;
+  height: auto;
+  margin-top: 0.4rem;
+  aspect-ratio: 1;
   object-fit: cover;
-  object-position: 42% 50%;
+  object-position: 37% 50%;
 }
 .intro { margin-top: 1rem; }
 
-/* Entries, with their years in the left margin */
-.entry { position: relative; }
-.years {
-  position: absolute;
-  left: calc(-1 * var(--gutter));
-  width: var(--gutter);
-  font-size: 0.75rem;
-  line-height: 1.76; /* shares a baseline with the first line of the entry */
-  font-variant-numeric: oldstyle-nums;
-}
+#publications { margin-top: 2.6rem; }
+.pub { margin-top: 2.2rem; align-items: center; }
+.figure img { display: block; max-width: 100%; max-height: 9rem; margin: 0 auto; }
 
-/* Publications: citation, then its table-of-contents image */
-#publications { clear: both; }
-.pub { display: grid; grid-template-columns: 1fr 13rem; column-gap: 2rem; margin-top: 1.5rem; }
-.toc { grid-column: 2; }
-.toc img { display: block; max-width: 100%; max-height: 10rem; }
-
-sub, sup { line-height: 0; }
-
-/* No room for a margin: years go above their entry, images below it */
-@media (max-width: 52rem) {
-  :root { --gutter: 0rem; font-size: 112.5%; }
+/* Phones: images stack above their text */
+@media (max-width: 40rem) {
+  :root { font-size: 112.5%; }
   body { padding-top: 2rem; }
-  .years { position: static; width: auto; line-height: 1.5; }
-  .pub { display: block; }
-  .toc { display: block; margin-top: 0.5rem; }
-}
-@media (max-width: 32rem) {
-  .photo { float: none; display: block; margin: 0 0 1rem; }
+  .row { display: block; }
+  .photo { width: 10rem; margin: 0 0 1rem; }
+  .figure { display: block; margin-bottom: 0.6rem; }
+  .figure img { margin: 0; }
 }
