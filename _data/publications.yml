@@ -1,4 +1,5 @@
 # Newest first. Give each entry a `doi`, or a `url` if it has none.
+# Only entries with `selected: true` appear on the site.
 - authors: "**J. A. Esterhuizen**, A. Mathur, B. R. Goldsmith, S. Linic"
   title: "High-performance iridium–molybdenum oxide electrocatalysts for water oxidation in acid: Bayesian optimization discovery and experimental testing"
   journal: J. Am. Chem. Soc.
@@ -7,6 +8,7 @@
   pages: 5511–5522
   year: 2024
   doi: 10.1021/jacs.3c13491
+  selected: true
   image: jacs_2024.jpeg
   alt: "A Bayesian optimization loop beside a plot showing iridium–molybdenum oxide reaching higher current density than iridium oxide"
 
@@ -24,6 +26,7 @@
   pages: 175–184
   year: 2022
   doi: 10.1038/s41929-022-00744-z
+  selected: true
   image: nature_catal_2022.png
   alt: "A black box labeled machine learning unfolding into a transparent box with a nanoparticle inside"
 
@@ -35,6 +38,7 @@
   pages: 923–940
   year: 2021
   doi: 10.1016/j.checat.2021.07.014
+  selected: true
   image: chem_catal_2021.jpg
   alt: "Electronic structure data passing through principal component analysis to link geometry with catalytic properties"
 
@@ -46,6 +50,7 @@
   pages: 3100–3117
   year: 2020
   doi: 10.1016/j.chempr.2020.09.001
+  selected: true
   image: chem_2020.jpeg
   alt: "Ligand and strain effects feeding an iGAM model that predicts adsorption energy"
 
@@ -68,5 +73,6 @@
   pages: 2311–2323
   year: 2018
   doi: 10.1002/aic.16198
+  selected: true
   image: aichej_2020.webp
   alt: "Cover of the AIChE Journal"

@@ -3,7 +3,7 @@
 My personal website, styled after my resume.
 
 - `index.html`: the intro and links
-- `_data/publications.yml`: the publication list
+- `_data/publications.yml`: every publication; `selected: true` puts one on the page
 - `assets/img/publication_preview/`: table-of-contents images for the publications
 - `assets/css/main.css`: all of the styling
 

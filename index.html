@@ -8,18 +8,19 @@ layout: default
     <p>San Francisco, CA</p>
     <p>email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     <p><span class="sc">url</span>: <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>, <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>, <a href="https://github.com/{{ site.github }}">GitHub</a></p>
-    <p class="intro">Hi! I am currently an applied scientist at <a href="https://sustainability.aboutamazon.com/">Amazon Sustainability</a> working on carbon measurement and AI for Materials. Prior to Amazon, I got my Ph.D. in Chemical Engineering at the <a href="https://umich.edu/">University of Michigan</a>, where my thesis focused on using machine learning to augment and improve quantum mechanical studies of catalytic materials, with a focus on materials discovery and optimization.</p>
+    <p class="intro">Hi! I am currently an applied scientist at <a href="https://sustainability.aboutamazon.com/">Amazon Sustainability</a> working on AI for Materials. Prior to Amazon, I got my Ph.D. in Chemical Engineering at the <a href="https://umich.edu/">University of Michigan</a>, where my <a href="https://deepblue.lib.umich.edu/items/76801767-8ee8-4fab-914c-aa75672c49e5">thesis</a> focused on using machine learning to augment and improve quantum mechanical studies of catalytic materials, with a focus on materials discovery and optimization.</p>
   </div>
 </header>
 
 <section id="publications">
   <div class="row">
     <div class="text">
-      <h2>Publications</h2>
-      <p>Also on <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>.</p>
+      <h2>Selected publications</h2>
+      <p>Full list on <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>.</p>
     </div>
   </div>
-  {%- for pub in site.data.publications %}
+  {%- assign selected = site.data.publications | where: "selected", true %}
+  {%- for pub in selected %}
   {% include publication.html pub=pub %}
   {%- endfor %}
 </section>
