@@ -2,8 +2,9 @@
 
 My personal website, styled after my resume.
 
-- `index.html`: positions, education, awards
-- `_data/publications.yml`: publications; `selected: true` puts one on the home page
+- `index.html`: the intro and links
+- `_data/publications.yml`: the publication list
+- `assets/img/publication_preview/`: table-of-contents images for the publications
 - `assets/css/main.css`: all of the styling
 
 To preview locally:

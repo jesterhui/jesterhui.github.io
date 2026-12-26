@@ -2,74 +2,18 @@
 layout: default
 ---
 <header>
+  <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" width="1024" height="768" alt="Jacques Esterhuizen">
   <h1>Jacques Esterhuizen</h1>
-  <p class="epigraph"><i>Attention is the rarest and purest form of generosity.</i> — Simone Weil, letter to Joë Bousquet, 13&nbsp;April&nbsp;1942</p>
-  <p>San&nbsp;Francisco,&nbsp;CA</p>
+  <p>San Francisco, CA</p>
   <p>email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-  <p><span class="sc">url</span>: <a href="https://www.linkedin.com/in/{{ site.linkedin }}">linkedin.com/in/{{ site.linkedin }}</a>, <a href="https://github.com/{{ site.github }}">github.com/{{ site.github }}</a>, <a href="{{ '/publications/' | relative_url }}">publications</a></p>
+  <p><span class="sc">url</span>: <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>, <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>, <a href="https://github.com/{{ site.github }}">GitHub</a></p>
+  <p class="intro">Hi! I am currently an applied scientist at <a href="https://sustainability.aboutamazon.com/">Amazon Sustainability</a> working on carbon measurement and AI for Materials. Prior to Amazon, I got my Ph.D. in Chemical Engineering at the <a href="https://umich.edu/">University of Michigan</a>, where my thesis focused on using machine learning to augment and improve quantum mechanical studies of catalytic materials, with a focus on materials discovery and optimization.</p>
 </header>
 
-<section>
-  <h2>Positions</h2>
-
-  <div class="entry">
-    <p class="years">2022–present</p>
-    <p>Applied Scientist, Amazon (Sustainability; before that, Rufus and AWS Support), San&nbsp;Francisco,&nbsp;CA</p>
-    <div class="detail">
-      <p><i>RL for materials discovery.</i> Trained a tool-using language model agent to propose crystals in rounds, relaxing them with machine-learned interatomic potentials (MLIPs).</p>
-      <p><i>Distributed compute for materials screening.</i> Built a shared platform running thousands of parallel GPU jobs, from MLIP simulations to density functional theory (DFT).</p>
-      <p><a href="https://www.aboutamazon.com/news/retail/amazon-rufus"><i>RL post-training for Rufus.</i></a> Built a reward benchmark and rubric rewards for Amazon’s shopping assistant. Used verifiable rewards to target format errors and invalid product IDs for deployed models.</p>
-      <p><a href="https://sustainabilityexchange.amazon.com/news-and-highlights/measure-your-product-carbon-footprint-in-minutes-not-months"><i>Agents for product carbon footprints.</i></a> Built and launched an agent that estimates product footprints from text, inferring materials, manufacturing steps and usage and matching them to emissions data.</p>
-      <p><a href="https://docs.aws.amazon.com/awssupport/latest/user/ai-enhanced-support.html"><i>Retrieval and agents for AWS Support.</i></a> Led retrieval training that expanded service coverage. Shipped a fast agent for service health and cost questions in Support Center and Amazon Q.</p>
-    </div>
-  </div>
-
-  <div class="entry">
-    <p class="years">2017–2022</p>
-    <p>Graduate Research Assistant, University of Michigan, Ann Arbor, MI</p>
-    <div class="detail">
-      <p><i>Bayesian optimization for catalyst discovery.</i> Led a computational and experimental team using Gaussian processes to guide DFT calculations. Found and experimentally validated Ir–Mo oxides that improved efficiency (~30 mV lower overpotential) and cut iridium loss by 24% versus iridium oxide.</p>
-      <p><i>Interpretable models for catalysis.</i> Fit generalized additive models to DFT data to quantify how surface strain and subsurface composition govern alloy adsorption energies. Used unsupervised learning to identify electronic and geometric features linked to chemical activity.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2>Education</h2>
-  <div class="entry">
-    <p class="years">2022</p>
-    <p>PhD in Chemical Engineering, University of Michigan</p>
-    <div class="detail">
-      <p>Thesis: <a href="https://deepblue.lib.umich.edu/items/76801767-8ee8-4fab-914c-aa75672c49e5"><i>Accelerating the Design and Discovery of Heterogeneous Catalysts Using Machine Learning</i></a></p>
-      <p>Advisors: Bryan R. Goldsmith and Suljo Linic</p>
-    </div>
-  </div>
-  <div class="entry">
-    <p class="years">2017</p>
-    <p>BS in Chemical Engineering, University of Southern California, <i>magna cum laude</i></p>
-  </div>
-</section>
-
-<section>
-  <h2>Awards</h2>
-  <div class="entry">
-    <p class="years">2022</p>
-    <p>Towner Prize for Distinguished Academic Achievement (sole Chemical Engineering recipient)</p>
-  </div>
-  <div class="entry">
-    <p class="years">2021</p>
-    <p>Chemical Engineering Excellence in Research Award (one of two recipients)</p>
-  </div>
-  <div class="entry">
-    <p class="years">2020</p>
-    <p>Beyster Computational Innovation Graduate Fellowship (one of three recipients)</p>
-  </div>
-</section>
-
-<section>
-  <h2>Selected publications</h2>
-  {%- assign selected = site.data.publications | where: "selected", true %}
-  {%- for pub in selected %}
+<section id="publications">
+  <h2>Publications</h2>
+  <p>Also on <a href="https://scholar.google.com/citations?user={{ site.scholar }}">Google Scholar</a>.</p>
+  {%- for pub in site.data.publications %}
   {% include publication.html pub=pub %}
   {%- endfor %}
 </section>

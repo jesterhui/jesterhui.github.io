@@ -1,4 +1,4 @@
-# Newest first. `selected: true` also lists the paper on the home page.
+# Newest first. Give each entry a `doi`, or a `url` if it has none.
 - authors: "**J. A. Esterhuizen**, A. Mathur, B. R. Goldsmith, S. Linic"
   title: "High-performance iridium–molybdenum oxide electrocatalysts for water oxidation in acid: Bayesian optimization discovery and experimental testing"
   journal: J. Am. Chem. Soc.
@@ -7,7 +7,14 @@
   pages: 5511–5522
   year: 2024
   doi: 10.1021/jacs.3c13491
-  selected: true
+  image: jacs_2024.jpeg
+  alt: "A Bayesian optimization loop beside a plot showing iridium–molybdenum oxide reaching higher current density than iridium oxide"
+
+- authors: "**J. A. Esterhuizen**"
+  title: "Accelerating the design and discovery of heterogeneous catalysts using machine learning"
+  venue: PhD thesis, University of Michigan
+  year: 2022
+  url: https://deepblue.lib.umich.edu/items/76801767-8ee8-4fab-914c-aa75672c49e5
 
 - authors: "**J. A. Esterhuizen**, B. R. Goldsmith, S. Linic"
   title: "Interpretable machine learning for knowledge generation in heterogeneous catalysis"
@@ -17,7 +24,8 @@
   pages: 175–184
   year: 2022
   doi: 10.1038/s41929-022-00744-z
-  selected: true
+  image: nature_catal_2022.png
+  alt: "A black box labeled machine learning unfolding into a transparent box with a nanoparticle inside"
 
 - authors: "**J. A. Esterhuizen**, B. R. Goldsmith, S. Linic"
   title: "Uncovering electronic and geometric descriptors of chemical activity for metal alloys and oxides using unsupervised machine learning"
@@ -27,7 +35,8 @@
   pages: 923–940
   year: 2021
   doi: 10.1016/j.checat.2021.07.014
-  selected: true
+  image: chem_catal_2021.jpg
+  alt: "Electronic structure data passing through principal component analysis to link geometry with catalytic properties"
 
 - authors: "**J. A. Esterhuizen**, B. R. Goldsmith, S. Linic"
   title: "Theory-guided machine learning finds geometric structure-property relationships for chemisorption on subsurface alloys"
@@ -37,7 +46,8 @@
   pages: 3100–3117
   year: 2020
   doi: 10.1016/j.chempr.2020.09.001
-  selected: true
+  image: chem_2020.jpeg
+  alt: "Ligand and strain effects feeding an iGAM model that predicts adsorption energy"
 
 - authors: "N. M. Orchanian, L. E. Hong, J. A. Skrainka, **J. A. Esterhuizen**, D. A. Popov, S. C. Marinescu"
   title: "Surface-immobilized conjugated polymers incorporating rhenium bipyridine motifs for electrocatalytic and photocatalytic CO<sub>2</sub> reduction"
@@ -47,6 +57,8 @@
   pages: 110–123
   year: 2019
   doi: 10.1021/acsaem.8b01745
+  image: jacs_2018.gif
+  alt: "A rhenium bipyridine polymer on an electrode converting carbon dioxide to carbon monoxide"
 
 - authors: "B. R. Goldsmith, **J. Esterhuizen**, J.-X. Liu, C. J. Bartel, C. Sutton"
   title: "Machine learning for heterogeneous catalyst design and discovery"
@@ -56,4 +68,5 @@
   pages: 2311–2323
   year: 2018
   doi: 10.1002/aic.16198
-  selected: true
+  image: aichej_2020.webp
+  alt: "Cover of the AIChE Journal"

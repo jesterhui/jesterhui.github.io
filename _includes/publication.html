@@ -1,1 +1,9 @@
-<p class="pub">{{ include.pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}, <a href="https://doi.org/{{ include.pub.doi }}">{{ include.pub.title }}</a>, <i>{{ include.pub.journal }}</i> {{ include.pub.volume }} ({{ include.pub.year }}).</p>
+{%- assign pub = include.pub -%}
+{%- if pub.doi %}{% assign link = pub.doi | prepend: "https://doi.org/" %}{% else %}{% assign link = pub.url %}{% endif -%}
+<div class="entry pub">
+  <p class="years">{{ pub.year }}</p>
+  <p>{{ pub.authors | replace: ". ", ".&nbsp;" | markdownify | remove: '<p>' | remove: '</p>' | strip }}, <a href="{{ link }}">{{ pub.title }}</a>, {% if pub.journal %}<i>{{ pub.journal }}</i> {{ pub.volume }}{% else %}{{ pub.venue }}{% endif %}&nbsp;({{ pub.year }}).</p>
+  {%- if pub.image %}
+  <a class="toc" href="{{ link }}" tabindex="-1"><img src="{{ pub.image | prepend: '/assets/img/publication_preview/' | relative_url }}" alt="{{ pub.alt | escape }}" loading="lazy"></a>
+  {%- endif %}
+</div>
