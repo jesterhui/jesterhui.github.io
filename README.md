@@ -4,7 +4,6 @@ My personal website, styled after my resume.
 
 - `index.html`: positions, education, awards
 - `_data/publications.yml`: publications; `selected: true` puts one on the home page
-- `_posts/`: blog posts. Add `math: true` to the front matter if a post uses LaTeX.
 - `assets/css/main.css`: all of the styling
 
 To preview locally:

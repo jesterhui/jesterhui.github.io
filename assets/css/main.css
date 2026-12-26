@@ -70,20 +70,6 @@ nav { margin-bottom: 1.6rem; }
 .pub + .pub, .entry:has(.pub) + .entry { margin-top: 0.4rem; }
 h1 + p + section { margin-top: 1rem; }
 
-/* Blog posts */
-.date { margin-bottom: 1.4rem; }
-.post { line-height: 1.42; }
-.post h2 { margin: 2rem 0 0.6rem; }
-.post p, .post ul, .post ol, .post blockquote, .post figure { margin: 0 0 0.8rem; }
-.post .date { margin-bottom: 1.4rem; }
-.post ul, .post ol { padding-left: 1.6rem; }
-.post li { margin-bottom: 0.4rem; }
-.post blockquote { margin-left: 1.6rem; font-style: italic; }
-.post figure { margin: 1.4rem 0; }
-.post img { display: block; width: 26rem; max-width: 100%; height: auto; }
-.post figcaption { margin-top: 0.4rem; font-size: 0.9rem; }
-.post code { font-size: 0.8em; }
-.post mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
 sub, sup { line-height: 0; }
 
 /* No room for a margin: years go above their entry */

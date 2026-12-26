@@ -10,15 +10,10 @@ linkedin: jacquesesterhuizen
 github: jesterhui
 scholar: qI94iYwAAAAJ
 
-permalink: /blog/:year/:title/
-
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
 
 defaults:
-  - scope: { path: "", type: posts }
-    values: { layout: post }
   - scope: { path: assets }
     values: { sitemap: false }
   - scope: { path: google9d08cf6625f32a3b.html }
